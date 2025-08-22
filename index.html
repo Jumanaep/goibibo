@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>goibibo</title>
+        <link rel="stylesheet" href="day8.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo"><span>go</span>ibibo</div>
+                <nav>
+                  <ul>
+                    <li><a href=""><img src="images/airplane.png" width=40px height="40px" alt="logo">Flights</a></li>
+                    <li><a href=""><img src="images/resort.png" width=40px height="40px" alt="logo">Hotels</a></li>
+                    <li><a href=""><img src="images/bullet-train.png" width=40px height="40px" alt="logo">Trains</a></li>
+                    <li><a href=""><img src="images/taxi.png" width=40px height="40px" alt="logo">Cabs</a></li>
+                    <li><a href=""><img src="images/tour-bus.png" width=40px height="40px" alt="logo">Bus</a></li>
+                    <li><a href=""><img src="images/sunbed.png" width=40px height="40px" alt="logo">Holidays</a></li>
+                    <li><a href=""><img src="images/dollar.png" width=30px height="30px" alt="logo">Forex</a></li>
+                    <li><a href=""><img src="images/shield2.png" width=30px height="30px" alt="logo">Insurance</a></li>
+                    <li><a href=""><img src="images/luggage.png" width="30px" height="30px" alt="logo"></a></li>
+                    <li>Manage Booking <br>My Trip</li>
+                  </ul>
+                </nav>
+                <button class="login"><img src="images/user.png" width="30px" height="30px" alt="logo">Login / Signup </button>
+        </header>
+        <div class="section1">
+            Domestic and International Flights
+        
+
+          <div class="box1">
+            <div class="type1">
+                   <label><input type="radio" name="trip" checked > One-way </label>
+                   <label><input type="radio" name="trip" checked > Round-trip </label>
+                   <label><input type="radio" name="trip" checked > Multi-city </label>
+            </div>
+              <div class="type2">
+                   <div class="boxcontainer">
+                      <div class="frombox">
+                          <label for="from">From</label>
+                          <input type="text" id="from" placeholder="Enter city or airport">
+                      </div>
+                      <div class="switch-icon">
+                         &#8646;
+                      </div>
+
+                      <div class="frombox">
+                        <label for="to">To</label>
+                        <input type="text" id="to" placeholder="Enter city or airport" />
+                      </div>
+                     
+                      <div class="form-item">
+                        <label>Departure</label>
+                        <div class="value">8 Jul'25</div>
+                        <small>Tuesday</small>
+                      </div>
+                      <div class="form-item">
+                        <label>Return</label>
+                        <div class="return">Click to add a return flight for better discounts</div>
+                      </div>
+                      <div class="frm">
+                        <label >Travellers & Class</label>
+                        <div class="value"><strong>Adult</strong></div>
+                        <select class="select" name="" id="" aria-placeholder="select numbers of adults">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                        </select>
+                        <select class="class" name="" id="" aria-placeholder="select class">
+                          <option>Economy</option>
+                          <option>Premium Economy</option>
+                          <option>Business</option>
+                          <option>First Class</option>
+                        </select>
+                      </div>
+                   </div>
+         
+                            
+
+                
+              </div>
+               <div class="type4">
+                  <div class="one">
+                    <div class="two">
+                      <div class="tww">More Benefits</div>
+                      <div class="twoo">Spcial Fares</div>
+                    </div>
+                      <div class="three">
+                        <input type="checkbox"><img src="images/graduated.png" alt="Student">
+                        <span><strong>Student</strong><br>Extra Baggage</span>
+                      </div>
+
+                      <div class="three">
+                         <input type="checkbox"><img src="images/old-man.png" alt="Senior Citizen">
+                        <span><strong>Senior Citizen</strong><br>Exclusive Discounts</span>
+                      </div>
+
+                      <div class="three">
+                          <input type="checkbox"><img src="images/soldier.png" alt="Armed Forces">
+                         <span><strong>Armed Forces</strong><br>Exclusive Discounts</span>
+                      </div>
+
+                      <div class="three">
+                         <input type="checkbox"> <img src="images/doctor.png" alt="Doctors & Nurses">
+                         <span><strong>Doctors & Nurses</strong><br>Exclusive Discounts</span>
+                      </div>
+                  </div>
+               </div>
+          </div>  
+           <button class="search-box">SEARCH FLIGHTS</button>
+        </div> 
+    </body>
+</html>
